@@ -18,13 +18,13 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "build:tailwind": "tailwindcss build src/index.css -o src/tailwind.css",
-    "start": "npm run build:tailwind && react-scripts start",
-    "build": "npm run build:tailwind && react-scripts build",
+    "build:tailwind": "node init && tailwindcss build src/index.css -o src/tailwind.css",
+    "start": "node init && npm run build:tailwind && react-scripts start",
+    "build": "node init && npm run build:tailwind && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "node init && storybook build"
   },
   "eslintConfig": {
     "extends": [
